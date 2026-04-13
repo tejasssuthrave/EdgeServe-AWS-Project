@@ -1,0 +1,24 @@
+# Keys — NEVER push
+*.pem
+*.key
+*.crt
+cloudfront_private.pem
+cloudfront_public.pem
+
+# AWS credentials
+.aws/
+credentials
+
+# Logs
+*.log
+/system_logs/
+
+# Temp files
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+
+# Screenshots folder (add manually)
+screenshots/*
+!screenshots/.gitkeep
